@@ -1,0 +1,74 @@
+{
+    "expectedConsultationHeaderText": {
+        "text": "Speak 1-on-1 with our 40+ Certified Jyotish Acharyas Online"
+    },
+
+    "expectedVedicTextTitle": {
+        "text": "Vedic Jyotisha and Vāstu Consultation"
+    },
+
+    "expectedPremiumTextTitle": {
+        "text": "Premium Consultation"
+    },
+
+    "expectedThirtyminsJyotishaTextTitle": {
+        "text": "30-Min Jyotisha Consultation"
+    },
+
+    "expectedBirthChartTextTitle": {
+        "text": "Birth-Chart Reading"
+    },
+
+    "expectedCompatibilityTextTitle": {
+        "text": "Compatibility Consultation"
+    },
+
+    "expectedMuhurathaTextTitle": {
+        "text": "Muhuratha Reading"
+    },
+
+    "expectedWeddingTextTitle": {
+        "text": "Wedding Muhuratha"
+    },
+
+    "expectedGraphologyTextTitle": {
+        "text": "Graphology Consultation"
+    },
+
+    "expectedSignatureTextTitle": {
+        "text": "Signature Graphology"
+    },
+
+    "expectedThirtyDayGraphoTextTitle": {
+        "text": "30-Day Grapho-Therapy"
+    },
+
+    "expectedNinetyDayHealthGraphoTextTitle": {
+        "text": "90-Day Health Grapho-Therapy"
+    },
+
+    "expectedVastuConsultationTextTitle": {
+        "text": "Vāstu Consultation for Home & Office"
+    },
+
+    "expectedHowOurTextTitle": {
+        "text": "How Our Consultation Works?"
+    },
+
+    "expectedWhyChooseTextTitle": {
+        "text": "Why Choose JyotirVāstu Academy?"
+    },
+
+    "expectedBookYourTextTitle": {
+        "text": "Book Your Consultation Today"
+    },
+
+    "expectedFaqTextTitle": {
+        "text": "Frequently Asked Questions"
+    },
+
+    "expectedFAQCount": {
+        "number": 8
+    }
+
+}

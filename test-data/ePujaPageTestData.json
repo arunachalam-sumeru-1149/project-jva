@@ -1,0 +1,42 @@
+{
+    "expectedEPujaHeaderText": {
+        "text": "Online Vedic Pujas"
+    },
+
+    "expectedAboutPujaTextTitle": {
+        "text": "About Pujas at JyotirVāstu Academy"
+    },
+
+    "expectedExperienceAuthTextTitle": {
+        "text": "Experience Authentic Online Puja Services with Certified Vedic Pandits"
+    },
+
+    "expectedPujaSignificanceTextTitle": {
+        "text": "Puja and Its Significance"
+    },
+
+    "expectedHomaSignificanceTextTitle": {
+        "text": "Homa and Its Significance"
+    },
+
+    "expectedHowArePujaTextTitle": {
+        "text": "How Are Our Pujas and Homas Performed?"
+    },
+
+    "expectedWhyChooseTextTitle": {
+        "text": "Why Choose Online Puja by JyotirVāstu Academy?"
+    },
+
+    "expectedHowItWorksTextTitle": {
+        "text": "How It Works?"
+    },
+
+    "expectedFaqTextTitle": {
+        "text": "FAQs"
+    },
+
+    "expectedFAQCount": {
+        "number": 3
+    }
+
+}
