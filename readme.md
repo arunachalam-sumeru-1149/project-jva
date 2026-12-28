@@ -17,32 +17,30 @@ The framework is designed to automate and validate web application functionaliti
 
 ## Project Structure
 
-Project/
+jva/
 │
 ├── pages/
-│   └── customerSite/
-│       └── consultationsPage.ts
-|       └── ePujaPage.ts
-|       └── homePage.ts
-|       └── loginPage.ts
-|       
+|   ├──customerSite
+│      └── consultationsPage.ts
+│      └── ePujaPage.ts
+│      └── homePage.ts
+|      └── loginPage.ts
+│
+├── test-data/
+│   └── consultationsPageTestData.json
+│   └── ePujaPageTestData.json
+│
 ├── tests/
-│   └── customerSite/
+│   ├── customerSite/
 │       └── consultationsPage-test.spec.ts
 |       └── ePujaPage-test.spec.ts
 |       └── homePagePage-test.spec.ts
 |       └── loginPage-test.spec.ts
 │
-├── test-data/
-|   └── consultationsPageTestData.json
-|   └── ePujaPageTestData.json
-│
-├── playwright-report/
-│
 ├── playwright.config.ts
+├── tsconfig.json
 ├── package.json
 ├── package-lock.json
-├── tsconfig.json
 └── readme.md
 
 ## Prerequisites
