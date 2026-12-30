@@ -35,6 +35,7 @@ export class ConsultationPage {
     readonly consultantName: Locator
     readonly noConsultationMessage: Locator
     readonly resetButton: Locator
+    readonly consultationInsidePageText: Locator
     
 
     constructor(page: Page) {
@@ -49,7 +50,7 @@ export class ConsultationPage {
         this.filtersOfConsultationCards = page.locator(".border-input.text-primary")
         this.consultationDescription = page.locator(".font-light.break-words")
         this.consultationPrice = page.locator(".min-w-0.flex-1.text-lg")
-        this.bookButton = page.locator("//span[text()='Book']")
+        this.bookButton = page.locator('//span[@class="text-xs"]')
         this.vedicTextTitle = page.locator(".text-2xl.font-semibold")
         this.premiumTextTitle = page.locator("(//h3[@class='text-xl font-semibold'])[1]")
         this.thirtyminsJyotishaTextTitle = page.locator("(//h3[@class='text-xl font-semibold'])[2]")
@@ -71,6 +72,7 @@ export class ConsultationPage {
         this.consultantName = page.locator(".text-sm.outline-hidden.transition")
         this.noConsultationMessage = page.locator(".text-muted-foreground.pt-12.text-center.text-xs")
         this.resetButton = page.locator("//button[text()='Reset']")
+        this.consultationInsidePageText = page.locator('//h1[@class="text-brand-dark mb-4 font-serif text-3xl leading-tight font-bold lg:text-5xl"]')
         
 
     }
@@ -297,6 +299,7 @@ export class ConsultationPage {
         }
 
     }
+
     async applyFiltersOnConsultationPage() {
 
         const initialConsultationCount = await this.getTotalConsulationCount()
@@ -348,6 +351,14 @@ export class ConsultationPage {
 
         }
 
+    }
+
+    async selectConsultation(consultationName: string) {
+        
+        const consultation = this.consultationName.getByText(consultationName, {exact: true});
+
+        await consultation.click();
+            
     }
 
 }

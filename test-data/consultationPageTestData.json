@@ -69,6 +69,10 @@
 
     "expectedFAQCount": {
         "number": 8
-    }
+    },
 
+    "expectedConsultationCard": [
+        "Graphology Consultation"
+    ]
+    
 }

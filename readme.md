@@ -17,6 +17,7 @@ The framework is designed to automate and validate web application functionaliti
 
 ## Project Structure
 
+```text
 jva/
 │
 ├── pages/
@@ -42,6 +43,7 @@ jva/
 ├── package.json
 ├── package-lock.json
 └── readme.md
+```
 
 ## Prerequisites
 

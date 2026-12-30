@@ -1,0 +1,10 @@
+{
+    "validEmail": {
+        "email": "ganol19214@afronewz.com"
+    },
+
+    "expectedUserName": {
+        "username": "Ganol"
+    }
+
+}
